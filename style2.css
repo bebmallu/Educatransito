@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Afacad Flux", sans-serif;
+  background-color: #EBEBEB;
+  background-size: cover;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  padding: 1rem 2rem;
+  position: relative;
+  z-index: 100;
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* LOGO + TÍTULO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo img {
+  width: 180px;
+  height: 100px;
+}
+
+.titulo h1 {
+  font-size: 1.6rem;
+  color: #d32f2f;
+  margin-bottom: 0.3rem;
+}
+
+.titulo p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* MENU */
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #d32f2f;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .topo {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .menu ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .titulo h1 {
+    font-size: 1.3rem;
+  }
+
+  .titulo p {
+    font-size: 0.9rem;
+  }
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .menu ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #d32f2f;
+  padding-left: 10px;
+}
+
+header p {
+  color: #555;
+  font-size: 1rem;
+  margin-top: 5px;
+  padding-left: 10px;
+}
+
+footer {
+  height: 150px;
+  position: relative;
+  background: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #444;
+  border-top: 2px solid #ccc;
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+.carro {
+  position: absolute;
+  bottom: 5px;
+  left: 100%;
+  width: 140px;
+  animation: moverCarro 8s linear infinite;
+}
+
+@keyframes moverCarro {
+  0% { left: 100%; }
+  100% { left: -200px; }
+}
+
+/* Layout geral */
+.campanhas-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+/* Flyer à esquerda */
+.campanhas-flyer img {
+  width: 519px;
+  height: 724px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+/* Conteúdo à direita */
+.campanhas-conteudo {
+  flex: 1;
+}
+
+/* Caixa geral */
+.campanhas {
+  max-width: 1300px;
+  margin: 60px auto;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  backdrop-filter: blur(6px);
+}
+
+/* GRID agora virou lista vertical */
+.campanhas-grid {
+  display: flex;
+  flex-direction: column;   /* ← AQUI! Fica tudo embaixo */
+  gap: 1.5rem;
+  margin-top: 20px;
+}
+
+/* Cards */
+.campanha-card {
+  background: rgba(255, 255, 255, 0.65);
+  border-radius: 15px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.campanha-card {
+  background: rgba(255, 255, 255, 0.65);
+  border-radius: 15px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+
+  /* NOVO → organiza o conteúdo em coluna */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Empurra o texto e deixa o botão sempre embaixo */
+.campanha-card p {
+  margin-bottom: 1rem;
+}
+
+/* Mantém o botão no fim da caixa */
+.btn-campanha {
+  margin-top: auto;   /* ← AQUI! Sempre vai para o final */
+  text-decoration: none;
+  background: #f9a825;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+/* SEÇÃO DO VÍDEO EM DESTAQUE */
+.video-destaque {
+  max-width: 900px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  backdrop-filter: blur(5px);
+}
+
+.video-destaque h2 {
+  font-size: 2rem;
+  color: #d32f2f;
+  margin-bottom: 20px;
+}
+
+.video-centro {
+  width: 100%;
+  max-width: 750px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
